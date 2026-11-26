@@ -1,0 +1,6 @@
+{
+  "feature": "hostel_distance_km",
+  "threshold": 5.6220202020202015,
+  "direction": "<=",
+  "test_accuracy": 0.7333
+}

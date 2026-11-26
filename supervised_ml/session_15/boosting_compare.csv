@@ -1,0 +1,5 @@
+model,train_accuracy,test_accuracy,training_time_sec
+DecisionTreeClassifier,0.9805,0.7399,0.006084
+RandomForestClassifier (n=100),0.9805,0.7848,0.152083
+AdaBoostClassifier (n=50),0.8234,0.7713,0.086618
+GradientBoostingClassifier (n=200),0.9311,0.7937,0.218714

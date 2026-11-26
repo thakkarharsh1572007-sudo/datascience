@@ -1,0 +1,3 @@
+model,num_features,train_R2,test_R2,train_RMSE,test_RMSE
+Clean Model (3 features),3,0.9918,0.9935,4.9228,4.4822
+Noisy Model (33 features),33,0.9959,0.9772,3.4996,8.3625

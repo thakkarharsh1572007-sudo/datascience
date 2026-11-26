@@ -1,0 +1,13 @@
+criterion,max_depth,test_accuracy
+gini,1,0.7738
+gini,2,0.9524
+gini,3,0.9643
+gini,4,0.9762
+gini,5,0.9286
+gini,6,0.9286
+entropy,1,0.7738
+entropy,2,0.9286
+entropy,3,0.9762
+entropy,4,0.9405
+entropy,5,0.9405
+entropy,6,0.9405

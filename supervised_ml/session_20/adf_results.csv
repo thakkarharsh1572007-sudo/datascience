@@ -1,0 +1,5 @@
+series,adf_statistic,p_value,stationary
+Raw passengers,0.8154,0.99188,False
+Log passengers,-1.717,0.422367,False
+Log passengers diff(1),-2.7171,0.071121,False
+Log passengers diff(1) + diff(12),-4.4433,0.000249,True

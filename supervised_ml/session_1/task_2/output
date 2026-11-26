@@ -1,0 +1,10 @@
+PS C:\Users\Dell\Desktop\data science\supervised_ml\session_1\task_2> python fest_pipeline.py     
+Feature 'hostel_distance_km' -> Test Accuracy: 73.33%
+Feature 'reg_days_before' -> Test Accuracy: 51.11%
+Saved best model to 'fest_model.json': {'feature': 'hostel_distance_km', 'threshold': 5.6220202020202015, 'direction': '<=', 'test_accuracy': 0.7333}
+PS C:\Users\Dell\Desktop\data science\supervised_ml\session_1\task_2> python predict_attendance.py
+Loaded model -> feature: 'hostel_distance_km', rule: <= 5.62
+
+Student (2 km, 3 days) -> Will Attend (1)
+Student (7 km, 10 days) -> Will Not Attend (0)
+Student (12 km, 25 days) -> Will Not Attend (0)

@@ -1,0 +1,4 @@
+strategy,test_precision,test_recall,test_f1
+Tuned RF (As-Is),0.5208,0.1634,0.2488
+Tuned RF (class_weight='balanced'),0.3873,0.5163,0.4426
+Tuned RF (SMOTE on train),0.4099,0.4314,0.4204

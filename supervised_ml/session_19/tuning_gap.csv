@@ -1,0 +1,3 @@
+model,train_f1,cv_f1,test_f1,train_to_test_gap
+Tuned RandomForestClassifier,0.6553,0.2516,0.2488,0.4065
+Tuned SVC Pipeline,0.2372,0.1812,0.2434,0.0062

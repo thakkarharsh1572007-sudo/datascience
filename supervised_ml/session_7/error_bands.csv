@@ -1,0 +1,4 @@
+model,error_band,count,percentage,rmse_pct_of_mean_units
+Multiple Linear Regression,under 10 units,88,97.78,1.73
+Multiple Linear Regression,10 to 25 units,2,2.22,1.73
+Multiple Linear Regression,over 25 units,0,0.0,1.73
