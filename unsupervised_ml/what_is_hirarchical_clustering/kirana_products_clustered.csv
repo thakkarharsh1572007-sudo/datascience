@@ -1,0 +1,39 @@
+product_name,monthly_units_sold,price_inr,margin_pct,shelf_life_days,ward_sklearn_cluster,ward_scipy_cluster
+Whole Wheat Atta 5kg,218,55.49,8.2,232,0,1
+Basmati Rice 5kg,182,95.6,9.12,218,0,1
+Toor Dal 1kg,227,80.06,8.19,134,0,1
+Moong Dal 1kg,277,125.84,15.56,188,0,1
+Chana Dal 1kg,177,83.67,9.96,207,0,1
+Refined Sugar 1kg,177,66.28,6.83,316,0,1
+Iodized Salt 1kg,280,165.56,12.47,265,0,1
+Mustard Oil 1L,234,107.21,6.34,113,0,1
+Sunflower Oil 1L,163,117.33,10.63,263,0,1
+Poha Flakes 1kg,221,65.85,4.12,212,0,1
+Sooji Rava 1kg,164,96.22,6.02,191,0,1
+Besan Flour 1kg,163,118.83,10.59,284,0,1
+Red Chilli Powder 500g,204,75.29,12.22,314,0,1
+Turmeric Powder 500g,81,127.96,10.51,307,1,2
+Masala Potato Chips,108,38.8,22.42,87,0,1
+Aloo Bhujia 400g,132,28.23,26.57,99,0,1
+Salted Peanuts 200g,159,38.79,34.64,97,0,1
+Cream Biscuits,187,51.15,20.27,62,0,1
+Marie Gold Biscuits,124,34.62,18.18,120,0,1
+Khakhra Masala Pack,137,51.43,20.39,119,0,1
+Moong Dal Namkeen,97,10.0,30.59,110,0,1
+Instant Noodles,93,43.63,26.37,102,0,1
+Fruit Cake Slice,180,35.91,20.19,63,0,1
+Roasted Makhana 100g,204,31.86,27.7,96,0,1
+Chocolate Wafer Bar,142,35.96,24.7,99,0,1
+Khatta Meetha Mix,189,14.13,30.97,84,0,1
+Herbal Bath Soap,62,164.9,23.52,391,1,2
+Mint Toothpaste 200g,73,190.83,33.14,791,1,2
+Detergent Bar 250g,102,173.18,14.06,413,1,2
+Washing Powder 1kg,68,113.64,16.6,488,1,2
+Dishwash Gel 500ml,70,235.0,20.6,672,1,2
+Anti-Dandruff Shampoo,64,214.48,16.98,341,1,2
+Coconut Hair Oil 200ml,28,216.53,10.7,577,1,2
+Floor Cleaner 1L,64,127.26,20.41,752,1,2
+Mosquito Repellent Coil,66,248.65,13.63,280,1,2
+Handwash Refill 750ml,113,101.4,22.84,570,1,2
+Kashmiri Saffron 5g Box,6,1450.0,45.0,730,1,2
+Bulk Commercial Ghee 15L,10,3400.0,6.5,365,2,3

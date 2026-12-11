@@ -1,0 +1,6 @@
+linkage_method,distance_metric,cluster_size_1,cluster_size_2,cluster_size_3,size_spread
+single,euclidean,1,1,36,35
+complete,euclidean,1,2,35,34
+average,euclidean,1,1,36,35
+ward,euclidean,1,12,25,24
+average,cityblock,1,1,36,35
